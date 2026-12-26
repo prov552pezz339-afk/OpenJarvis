@@ -49,6 +49,7 @@ _BUILTIN_TOOL_MODULES = (
     "knowledge_search",
     "browser",
     "browser_axtree",
+    "open_in_browser",
     "proactive_tools",
 )
 
